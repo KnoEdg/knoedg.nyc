@@ -7,6 +7,21 @@ Versions follow [Semantic Versioning](https://semver.org/): while this project
 is pre-1.0, a MINOR bump means new pages or capability, a PATCH bump means
 fixes only.
 
+## [Unreleased]
+
+### Fixed
+
+- **The KEE pages now match the public KEE v0.14.3 release.** The How it
+  works page and the technical overview expanded KEE as "Knowledge,
+  Epistemics & Eidos"; v0.14.1 renamed Eidos to Entity, and the name now
+  expands to "Knowledge, Epistemics & Entities", as the KEE README and
+  CITATION.cff state. Both pages called KEE "a framework"; they now call it a
+  specification, and the overview names the standards it builds on (PROV,
+  SKOS, DCTerms, OWL-Time and SHACL) in the README's own words. The overview
+  said detailed public specifications "will be introduced progressively";
+  it now states that v0.14.3 is released as a Normative Baseline, still
+  pre-1.0, and both pages link the public specification.
+
 ## [0.7.0] - 2026-08-21
 
 ### Added
