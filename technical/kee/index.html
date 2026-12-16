@@ -16,7 +16,8 @@
   <main><section class="page"><div class="shell copy">
     <p class="eyebrow">Technical overview</p>
     <h1>KEE and KnoEdg.NYC</h1>
-    <p id="kee-expansion"><strong>KEE</strong>—<a href="#knowledge">Knowledge</a>, <a href="#epistemics">Epistemics</a> &amp; <a href="#eidos">Eidos</a>—is the framework behind how KnoEdg.NYC organizes knowledge from different sources.</p>
+    <p id="kee-expansion"><strong>KEE</strong>—<a href="#knowledge">Knowledge</a>, <a href="#epistemics">Epistemics</a> &amp; <a href="#entities">Entities</a>—is the specification behind how KnoEdg.NYC organizes knowledge from different sources.</p>
+    <p>KEE builds on established standards rather than replacing them. It describes itself as a governed profile family over PROV, SKOS, DCTerms, OWL-Time and SHACL.</p>
 
     <h2>The problem</h2>
     <p>Sources can make different claims about the same subject. They may use different names or identifiers, reflect different points in time, carry different levels of authority, or later be corrected or replaced. Combining them without retaining those differences can create a misleading single account.</p>
@@ -30,7 +31,8 @@
     <p>The public site is a projection of that work, not the canonical evidence store. It is designed to make connected knowledge approachable while retaining links to the context needed to interpret it responsibly.</p>
 
     <h2>Current status</h2>
-    <p>Both KEE and its application to New York City are under active development. This overview describes the working architecture; detailed public specifications and data-backed views will be introduced progressively.</p>
+    <p>KEE v0.14.3 was publicly released on 2026-12-16 with the status Normative Baseline. It is still before version 1.0, so it can change before it is declared stable. The specification is published on <a href="https://github.com/KnoEdg/kee" target="_blank" rel="noopener noreferrer" aria-label="the KEE specification on GitHub (opens in a new tab)">GitHub<span aria-hidden="true"> ↗</span></a>.</p>
+    <p>Its application to New York City is under active development. Data-backed views will be introduced progressively.</p>
 
     <p><a href="/how-it-works/">← Back to How it works</a></p>
 
@@ -48,8 +50,8 @@
     </div>
 
     <div class="kee-term">
-      <h3 id="eidos">Eidos <a class="back-to-top" href="#kee-expansion" aria-label="Back to KEE definition" title="Back to top">↑</a></h3>
-      <p>KEE’s developing entity-and-agency layer. It addresses concerns such as identity, continuity, agency, delegation, authority and responsibility by composing established approaches rather than defining a universal model of its own.</p>
+      <span id="eidos"></span><h3 id="entities">Entities <a class="back-to-top" href="#kee-expansion" aria-label="Back to KEE definition" title="Back to top">↑</a></h3>
+      <p>KEE’s area of responsibility for entities and agency. It addresses concerns such as identity, continuity, agency, delegation, authority and responsibility by composing established approaches rather than defining a universal model of its own. Where KEE’s RDF form needs a type for these, it uses the W3C PROV standard’s Entity and Agent. This area was called Eidos before KEE v0.14.1.</p>
     </div>
   </div></section></main>
   <footer class="site-footer"><div class="shell"><p>KnoEdg.NYC · New York City, connected.</p></div></footer>
