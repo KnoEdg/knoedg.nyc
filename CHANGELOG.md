@@ -30,8 +30,9 @@ fixes only.
 - **The KEE pages no longer call KEE a "published" specification.** The word
   made KEE sound more established than a pre-1.0 specification is. How it
   works and the case study now call KEE "a specification", and the technical
-  overview says the specification is available on GitHub. The overview's
-  pre-1.0 status line is unchanged.
+  overview says the specification is available on GitHub. Each page's first
+  description of KEE now says what it is, then adds that it is currently at
+  an early, pre-1.0 stage. The overview's v0.14.3 status line is unchanged.
 
 ## [0.7.0] - 2026-08-21
 
