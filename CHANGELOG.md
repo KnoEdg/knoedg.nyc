@@ -27,6 +27,11 @@ fixes only.
   public-view artifact, and the page is regenerated from it. Regenerating
   also brings the committed page back in line with the renderer, which
   writes apostrophes as `&#x27;`; the rendered text is unchanged.
+- **The KEE pages no longer call KEE a "published" specification.** The word
+  made KEE sound more established than a pre-1.0 specification is. How it
+  works and the case study now call KEE "a specification", and the technical
+  overview says the specification is available on GitHub. The overview's
+  pre-1.0 status line is unchanged.
 
 ## [0.7.0] - 2026-08-21
 
