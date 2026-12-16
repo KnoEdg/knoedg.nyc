@@ -22,11 +22,17 @@ fixes only.
   it now states that v0.14.3 is released as a Normative Baseline, still
   pre-1.0, and both pages link the public specification.
 - **The KEE NYC case study no longer calls KEE "a framework".** Its opening
-  line now calls KEE a published specification, matching the How it works
-  page and the technical overview. The change is in the case study's
+  line now calls KEE a specification, matching the How it works page and
+  the technical overview. The change is in the case study's
   public-view artifact, and the page is regenerated from it. Regenerating
   also brings the committed page back in line with the renderer, which
   writes apostrophes as `&#x27;`; the rendered text is unchanged.
+- **The KEE pages no longer call KEE a "published" specification.** The word
+  made KEE sound more established than a pre-1.0 specification is. How it
+  works and the case study now call KEE "a specification", and the technical
+  overview says the specification is available on GitHub. Each page's first
+  description of KEE now says what it is, then adds that it is currently at
+  an early, pre-1.0 stage. The overview's v0.14.3 status line is unchanged.
 
 ## [0.7.0] - 2026-08-21
 
